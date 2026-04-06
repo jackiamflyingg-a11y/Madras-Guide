@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "name": "All India Radio",
+    "category": "Media",
+    "description": "Modern concrete and glass broadcasting building with tall antennas, multiple floors, windows reflecting sunlight, surrounded by trees and open paved areas, visible signage at entrance."
+  },
+  {
+    "id": 2,
+    "name": "Anna Centenary",
+    "category": "Memorial",
+    "description": "White marble memorial structure with a central statue, symmetrical gardens, wide steps leading to platform, decorative pillars and engraved inscriptions, surrounding walkways and trees."
+  },
+  {
+    "id": 3,
+    "name": "Anna Memorial",
+    "category": "Memorial",
+    "description": "Large white memorial with a bronze statue of C.N. Annadurai, open paved courtyard, ornamental lamps, landscaped gardens with shrubs and trees, and symmetrical stairways."
+  },
+  {
+    "id": 4,
+    "name": "Anna Nagar Tower",
+    "category": "Landmark Tower",
+    "description": "Tall concrete observation tower with cylindrical shaft, multiple viewing platforms, metal railings, surrounded by urban greenery, roads, and small landscaped areas."
+  },
+  {
+    "id": 5,
+    "name": "Annai Velankanni Church",
+    "category": "Church",
+    "description": "White plaster façade with twin bell towers, pointed arches, stained glass windows depicting saints, red-tiled sloping roofs, central nave, and manicured garden with statues and walkways."
+  },
+  {
+    "id": 6,
+    "name": "Armenian Church",
+    "category": "Church",
+    "description": "Historic colonial-style white building with square bell tower, pitched roof, arched windows with red brick accents, stone pathways, symmetrical courtyard, and neatly trimmed lawns."
+  },
+  {
+    "id": 7,
+    "name": "AVM Studios",
+    "category": "Film Studio",
+    "description": "Large industrial-style studio complex with multiple sound stages, high ceilings, glass and metal doors, gates with signage, and open parking and production areas."
+  },
+  {
+    "id": 8,
+    "name": "Besant Nagar Beach",
+    "category": "Beach",
+    "description": "Sandy beach with gently sloping shoreline, scattered palm trees, walking paths, open public areas, visible waves, umbrellas, small kiosks, and lifeguard towers."
+  },
+  {
+    "id": 9,
+    "name": "Birla Planetorium",
+    "category": "Planetarium",
+    "description": "White dome-shaped building with glass entrance, circular windows, modern façade, landscaped gardens around, and science displays visible near the entrance."
+  },
+  {
+    "id": 10,
+    "name": "Chennai Engineering College",
+    "category": "Educational Institution",
+    "description": "Large academic campus with rectangular concrete buildings, multiple floors, glass windows, sloping red-tiled roofs, central lawns, pathways, and tree-lined courtyards."
+  },
+  {
+    "id": 11,
+    "name": "DakshinaChitra Heritage Museum",
+    "category": "Heritage Museum",
+    "description": "Collection of traditional South Indian wooden houses with sloping tiled roofs, carved wooden pillars, open verandas, clay walls, colorful folk decorations, and cobblestone courtyards."
+  },
+  {
+    "id": 12,
+    "name": "EA Thousand Light",
+    "category": "Neighborhood",
+    "description": "Urban area with multi-story commercial buildings, traffic junctions, illuminated signage, crowded streets, street-level shops, and visible pedestrian crossings."
+  },
+  {
+    "id": 13,
+    "name": "Egmore Railway Station",
+    "category": "Railway Station",
+    "description": "Red-brick colonial railway building with tall arches, central clock tower, multiple entry doors, high ceilings, platform roofs, metal railings, and busy train tracks."
+  },
+  {
+    "id": 14,
+    "name": "Fort St. George",
+    "category": "Heritage Fort",
+    "description": "Massive red-brick fortress with high walls, watchtowers, arched windows, central flagstaff, wide stone courtyards, British cannons on ramparts, and surrounding greenery."
+  },
+  {
+    "id": 15,
+    "name": "Freemasons Hall",
+    "category": "Historic Building",
+    "description": "Colonial-style hall with red brick façade, tall decorative pillars, large arched entrance, symmetrical windows, sloping tiled roof, and open courtyard."
+  },
+  {
+    "id": 16,
+    "name": "Gemini Flyover",
+    "category": "Bridge/Flyover",
+    "description": "Concrete elevated flyover spanning multiple lanes, railings, ramps at junctions, visible underpasses, and urban surroundings with traffic and street signs."
+  },
+  {
+    "id": 17,
+    "name": "Government Museum and National Art Gallery",
+    "category": "Museum",
+    "description": "Colonial cream-colored building with tall pillars, arched windows, sloping tiled roofs, decorative cornices, symmetrical façade, landscaped gardens, bronze sculptures and stone statues outside, multiple blocks, red sandstone sections."
+  },
+  {
+    "id": 18,
+    "name": "Higginbothams",
+    "category": "Bookstore",
+    "description": "Colonial-style bookstore with tall wooden shelves, arched entrances, large glass windows, historic signage, and interior filled with books arranged neatly along aisles."
+  },
+  {
+    "id": 19,
+    "name": "IIT Chennai",
+    "category": "Educational Institution",
+    "description": "Modern technical campus with large academic buildings, research labs, lecture halls, red-tiled roofs, landscaped greenery, pathways, and open courtyards."
+  },
+  {
+    "id": 20,
+    "name": "Jayalalitha Memorial",
+    "category": "Memorial",
+    "description": "Granite and marble statue of J. Jayalalitha on central pedestal, surrounded by paved ceremonial area, landscaped gardens, fountains, and symmetry-focused layout."
+  },
+  {
+    "id": 21,
+    "name": "Kalaignar Memorial",
+    "category": "Memorial",
+    "description": "Memorial for M. Karunanidhi featuring portrait/statue, landscaped gardens, symmetrical pathways, open-air platform, decorative pillars, and small seating areas."
+  },
+  {
+    "id": 22,
+    "name": "Kapaleeshwarar Temple",
+    "category": "Temple",
+    "description": "Tall multi-tiered gopuram with intricate stucco carvings, stone base, colorful sculptures of deities, temple courtyard with smaller shrines, stone pillars, ceremonial lamps, and vibrant painted walls."
+  },
+  {
+    "id": 23,
+    "name": "Kathipara Flyover",
+    "category": "Bridge/Flyover",
+    "description": "Major elevated flyover with multiple lanes, ramps, concrete pillars, railings, surrounded by busy roads and urban infrastructure."
+  },
+  {
+    "id": 24,
+    "name": "Labour Statue",
+    "category": "Monument",
+    "description": "Bronze statue representing laborers, mounted on pedestal, surrounded by open paved area, symbolic relief carvings, and small landscaped garden."
+  },
+  {
+    "id": 25,
+    "name": "LIC Building",
+    "category": "Civic Building",
+    "description": "Tall rectangular office tower with glass windows, concrete façade, flat roof, modern minimalist design, surrounding pavement, and corporate signage."
+  },
+  {
+    "id": 26,
+    "name": "M A Chidambaram Stadium",
+    "category": "Sports Stadium",
+    "description": "Large cricket stadium with circular stands, floodlight towers, green playing field, boundary ropes, spectator seating, scoreboards, and main pavilion with roof."
+  },
+  {
+    "id": 27,
+    "name": "Madras Christian College",
+    "category": "Educational Institution",
+    "description": "Historic college campus with red-brick colonial buildings, sloping tiled roofs, rectangular windows, landscaped lawns, tree-lined pathways, and central courtyard."
+  },
+  {
+    "id": 28,
+    "name": "Madras Cricket Club",
+    "category": "Sports Club",
+    "description": "Colonial-style pavilion with open stands, green cricket field, floodlight poles, surrounding spectator area, and club signage."
+  },
+  {
+    "id": 29,
+    "name": "Madras High Court",
+    "category": "Civic Building",
+    "description": "Red-brick colonial building with large arches, domed roof, tall windows, symmetrical layout, decorative pillars, and landscaped garden in front."
+  },
+  {
+    "id": 30,
+    "name": "Madras Medical College",
+    "category": "Educational Institution",
+    "description": "Large historic medical campus with multiple blocks, clinical wards, lecture halls, central lawn, tree-lined paths, and colonial-style architecture."
+  },
+  {
+    "id": 31,
+    "name": "Madras War Cemetery",
+    "category": "Memorial",
+    "description": "Rows of white gravestones on manicured lawns, neatly paved pathways, memorial plaques, tall trees lining the cemetery, and symmetrical arrangement of tombstones."
+  },
+  {
+    "id": 32,
+    "name": "Mahatma Gandhi Statue",
+    "category": "Monument",
+    "description": "White stone statue of Mahatma Gandhi on pedestal, landscaped garden surroundings, symmetrical open space, symbolic carvings, and pedestrian pathways."
+  },
+  {
+    "id": 33,
+    "name": "Marina Beach",
+    "category": "Beach",
+    "description": "Wide sandy shoreline, gentle waves, palm trees along promenade, walking paths, scattered umbrellas, street vendors, lifeguard towers, and open horizon."
+  },
+  {
+    "id": 34,
+    "name": "MGR Central Railway Station",
+    "category": "Railway Station",
+    "description": "Modern railway terminal with multiple platforms, arched roofs, station signage, ticket counters, waiting areas, concrete walkways, and busy rail tracks."
+  },
+  {
+    "id": 35,
+    "name": "MGR Memorial",
+    "category": "Memorial",
+    "description": "Granite statue of M.G. Ramachandran on central pedestal, landscaped gardens, open paved ceremonial area, decorative columns, and fountain elements."
+  },
+  {
+    "id": 36,
+    "name": "Mint Street",
+    "category": "Street/Market",
+    "description": "Historic commercial street with rows of old buildings, shops with colorful signage, busy pedestrian traffic, street-level markets, and narrow asphalt roads."
+  },
+  {
+    "id": 37,
+    "name": "Napier Bridge",
+    "category": "Bridge",
+    "description": "Historic steel bridge with decorative arches, lamp posts along edges, pedestrian walkways, and river flowing underneath, painted red and cream."
+  },
+  {
+    "id": 38,
+    "name": "Nettykuppam pier",
+    "category": "Pier",
+    "description": "Concrete pier extending into the sea, metal railings, walking path, visible horizon, fishing activity, and scattered benches along the pier."
+  },
+  {
+    "id": 39,
+    "name": "Pallavaram Hill",
+    "category": "Natural Landmark",
+    "description": "Rocky hillock with natural vegetation, walking trails, panoramic views, scattered boulders, and small open spaces for visitors."
+  },
+  {
+    "id": 40,
+    "name": "Presidency College",
+    "category": "Educational Institution",
+    "description": "Colonial-style academic building with rectangular windows, sloping roofs, manicured lawns, tree-lined paths, and central courtyard with statues."
+  },
+  {
+    "id": 41,
+    "name": "Rajiv Gandhi Hospital",
+    "category": "Healthcare",
+    "description": "Modern hospital complex with multiple blocks, glass windows, ambulance bay, landscaped green areas, and patient entrance signage."
+  },
+  {
+    "id": 42,
+    "name": "Ranganathan Street",
+    "category": "Street/Market",
+    "description": "Commercial street with crowded sidewalks, neon signage, multi-story shops, busy traffic, and pedestrian crossings, urban streetscape."
+  },
+  {
+    "id": 43,
+    "name": "Ripon Building",
+    "category": "Civic Building",
+    "description": "Large white neoclassical building with central clock tower, Corinthian columns, wide staircases, rectangular windows, manicured lawn, decorative cornices, and symmetrical façade."
+  },
+  {
+    "id": 44,
+    "name": "Royapuram Railway Station",
+    "category": "Railway Station",
+    "description": "Historic colonial-style railway station with arched windows, high ceiling platforms, brick façade, multiple tracks, and ticket counters."
+  },
+  {
+    "id": 45,
+    "name": "San Thome Cathedral Basilica",
+    "category": "Church",
+    "description": "Neo-gothic white façade with tall pointed spires, large stained glass arched windows, red-tiled roof, symmetrical entrances, stone steps, and manicured garden surrounding the church."
+  },
+  {
+    "id": 46,
+    "name": "Secretariat Park",
+    "category": "Park",
+    "description": "Public landscaped park with walking paths, open lawns, benches, trees, decorative fountains, and paved plazas for visitors."
+  },
+  {
+    "id": 47,
+    "name": "Semmozhi Poonga",
+    "category": "Botanical Garden",
+    "description": "Modern botanical garden with landscaped lawns, flower beds, fountains, walking paths, seating areas, tropical trees, and greenhouses."
+  },
+  {
+    "id": 48,
+    "name": "Spencer Plaza",
+    "category": "Mall",
+    "description": "Multi-story shopping mall with modern interiors, glass and steel façade, escalators, numerous retail shops, and open atrium with skylights."
+  },
+  {
+    "id": 49,
+    "name": "St George Anglo Indian School",
+    "category": "Educational Institution",
+    "description": "Colonial-style school with red-tiled roofs, arched windows, central courtyard, playgrounds, tree-lined walkways, and student facilities."
+  },
+  {
+    "id": 50,
+    "name": "St Thomas Mount Church",
+    "category": "Church",
+    "description": "Historic hilltop church with white plastered walls, bell tower, stone steps leading up the hill, surrounding greenery, and panoramic city views."
+  },
+  {
+    "id": 51,
+    "name": "Thousand Light Mosque",
+    "category": "Mosque",
+    "description": "White mosque with central dome, twin minarets, arched entrances, ornate façade, courtyard with prayer area, decorative windows, and surrounding paved area."
+  },
+  {
+    "id": 52,
+    "name": "University of Madras",
+    "category": "Educational Institution",
+    "description": "Colonial-style university campus with red-brick and cream buildings, lecture halls, sloping tiled roofs, tree-lined lawns, landscaped courtyards, and walkways."
+  },
+  {
+    "id": 53,
+    "name": "Valluvar Kottam",
+    "category": "Memorial",
+    "description": "Stone chariot monument with intricately carved wheels and pillars, dome-like auditorium, engraved Tamil inscriptions on walls, wide paved area, and surrounding landscaped greenery."
+  },
+  {
+    "id": 54,
+    "name": "Victory War Memorial",
+    "category": "Memorial",
+    "description": "Triumphal arch commemorating soldiers, symmetrical paved courtyard, landscaped lawns, decorative columns, and central ceremonial pathway."
+  },
+  {
+    "id": 55,
+    "name": "Vivekananda House",
+    "category": "Historic Building",
+    "description": "Colonial-style red-tiled building with arched verandas, rectangular windows, landscaped garden, and heritage architecture."
+  },
+  {
+    "id": 56,
+    "name": "VR Mall",
+    "category": "Mall",
+    "description": "Modern multi-story shopping mall with glass façade, retail outlets, food court, entertainment areas, parking lots, and open plaza."
+  }
+]
